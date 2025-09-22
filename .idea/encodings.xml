@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/Auth-MSSC/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Common/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Doctors-MSSC/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Eureka-MSSC/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Medical-Units-MSSC/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Patient-MSSC/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Zuul-MSSC/src/main/java" charset="UTF-8" />
+  </component>
+</project>
